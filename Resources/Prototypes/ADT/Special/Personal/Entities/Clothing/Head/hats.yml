@@ -305,7 +305,7 @@
 #Cyrex5386
 - type: entity
   parent: ADTSponsorClothingHeadBase
-  id: ADTClothingHeadHatCyrex5386Niko
+  id: ADTClothingHeadHatNikoCyrex5386
   name: memorable hat
   description: An unusual hat with special inserts to make it more comfortable for those who have ears on their head, yet it’s still beautiful.
   suffix: Personal, Cyrex5386
@@ -318,6 +318,7 @@
   - type: Item
     size: Normal
   - type: Storage
+    maxItemSize: Small
     grid:
     - 0,0,0,1
   - type: UserInterface

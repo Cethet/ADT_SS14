@@ -416,7 +416,7 @@
 #Cyrex5386
 - type: entity
   parent: ADTSponsorClothingUniformBase
-  id: ADTClothingUniformJumpsuitCyrex5386Niko
+  id: ADTClothingUniformJumpsuitNikoCyrex5386
   name: memorable sweater
   description: An old, worn-out jumpsuit, clearly having been through a long adventure... Small yellow specks are visible on it, and they make it practically glow.
   suffix: Personal, Cyrex5386

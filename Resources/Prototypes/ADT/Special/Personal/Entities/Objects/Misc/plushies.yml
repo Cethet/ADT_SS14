@@ -1850,3 +1850,15 @@
     soundHit: *PlushieHealerSound
   - type: Edible
     useSound: *PlushieHealerSound
+
+#SosiskaVTeste
+- type: entity
+  parent: BasePlushie
+  id: ADTPlushieHollowing
+  name: plushie Elena
+  description: You’re looking at the plush toy... and the plush toy is awkwardly looking away.
+  suffix: Personal, SosiskaVTeste
+  components:
+  - type: Sprite
+    sprite: ADT/Special/Personal/SosiskaVTeste/toy.rsi
+    state: icon

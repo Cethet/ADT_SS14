@@ -210,7 +210,7 @@
 #Cyrex5386
 - type: entity
   parent: ADTSponsorClothingShoesBase
-  id: ADTClothingShoesCyrex5386Niko
+  id: ADTClothingShoesNikoCyrex5386
   name: memorable boots
   description: Durable and reliable boots that have been through a lot, endured hardships and misfortunes, but still serve faithfully.
   suffix: Personal, Cyrex5386

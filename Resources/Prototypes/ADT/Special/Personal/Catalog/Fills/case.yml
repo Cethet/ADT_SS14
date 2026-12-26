@@ -560,10 +560,10 @@
     containers:
       storagebase: !type:AllSelector
         children:
-        - id: ADTClothingUniformJumpsuitCyrex5386Niko
-        - id: ADTClothingHeadHatCyrex5386Niko
-        - id: ADTClothingNeckScarfCyrex5386Niko
-        - id: ADTClothingShoesCyrex5386Niko
+        - id: ADTClothingUniformJumpsuitNikoCyrex5386
+        - id: ADTClothingHeadHatNikoCyrex5386
+        - id: ADTClothingNeckScarfNikoCyrex5386
+        - id: ADTClothingShoesNikoCyrex5386
         - id: ADTPlushieNiko
   - type: Item
     size: Small
